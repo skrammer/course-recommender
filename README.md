@@ -18,6 +18,7 @@ It uses precomputed multilingual dense embeddings (`intfloat/multilingual-e5-bas
 course-recommender/
 ├── .gitattributes
 ├── .gitignore
+├── AI_USAGE.md
 ├── LICENSE
 ├── README.md
 ├── pyproject.toml
@@ -159,6 +160,10 @@ Tests use Python's standard library `unittest` (no extra packages needed):
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## AI Usage
+
+Generative AI coding assistants were used selectively during development for UI prototyping, code refactoring and comments, repository setup, documentation, and smoke tests. See [AI_USAGE.md](AI_USAGE.md) for a detailed breakdown (including the distinction between development tools and offline ML/LLM models used in the notebooks).
 
 ## License
 
