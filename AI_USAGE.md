@@ -23,17 +23,15 @@ The following core aspects were authored and directed by the repository owner:
 - MMM module catalogue scraping (`notebooks/01_modulcatalogue_scraper.ipynb`)
 - Dense embedding generation pipeline (`notebooks/02_embedding_calculations.ipynb`)
 - BERTopic clustering, custom bilingual stopword curation, cluster merging, and manual topic labeling (`notebooks/03_topic_modelling.ipynb`)
-- Experimental keyword-extraction notebook setup (`notebooks/experimental/keyword_creation.ipynb`)
 - Core recommendation logic design (elective and topic preference weighting, exclusion of mandatory `CC`/`BE` core courses from preference profiles, filtering out unavailable courses, and catalogue filtering criteria)
 - Review, testing, and validation of all AI-assisted changes
 
-## In-Project ML & LLM Models (Distinct from Development Tools)
+## In-Project ML Models (Distinct from Development Tools)
 
 - **Runtime recommender & web UI**: Neither `src/course_recommendation.py` nor `src/course_recommendation_ui.py` calls any external generative AI API. Recommendations run locally and deterministically using precomputed NumPy embeddings and pandas.
 - **Offline data pipeline notebooks**:
   - `intfloat/multilingual-e5-base` for dense multilingual course embeddings (`02_embedding_calculations.ipynb`)
   - BERTopic with UMAP and HDBSCAN for topic clustering (`03_topic_modelling.ipynb`)
-  - `Qwen/Qwen2.5-3B-Instruct` (local open-weights LLM) used **only** in the experimental prototype `notebooks/experimental/keyword_creation.ipynb`
 
 ## Review & Accountability
 

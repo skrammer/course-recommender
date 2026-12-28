@@ -189,11 +189,6 @@ desktop.ini
 .vscode/
 .idea/
 
-# Experimental notebook caches & generated outputs
-data/cache.json
-data/cache_fixed.json
-data/MMM_Modulcatalogue_keywords.csv
-
 # Local model caches
 .huggingface/
 models/

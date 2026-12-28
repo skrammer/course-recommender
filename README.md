@@ -32,9 +32,7 @@ course-recommender/
 ├── notebooks/
 │   ├── 01_modulcatalogue_scraper.ipynb     # Scrapes the MMM module catalogue
 │   ├── 02_embedding_calculations.ipynb     # Computes course embeddings (E5)
-│   ├── 03_topic_modelling.ipynb            # Clusters courses with BERTopic
-│   └── experimental/
-│       └── keyword_creation.ipynb          # Experimental LLM keyword extraction
+│   └── 03_topic_modelling.ipynb            # Clusters courses with BERTopic
 ├── src/
 │   ├── __init__.py
 │   ├── course_recommendation.py            # Core recommendation engine
@@ -147,11 +145,7 @@ Precomputed data files are already included in `data/`, so you can run the recom
    2. `notebooks/02_embedding_calculations.ipynb` → writes `data/MMM_Modulcatalogue_embeddings.npz`
    3. `notebooks/03_topic_modelling.ipynb` → writes `data/topics.csv` and `data/topic_embeddings.npz`
 
-All notebooks automatically resolve `data/` relative to the repository root, regardless of whether Jupyter is started from the repo root, `notebooks/`, or `notebooks/experimental/`.
-
-### Experimental Notebook
-
-`notebooks/experimental/keyword_creation.ipynb` is a prototype exploring local LLM keyword extraction (`Qwen/Qwen2.5-3B-Instruct`). Its generated cache and output files (`data/cache.json`, `data/cache_fixed.json`, `data/MMM_Modulcatalogue_keywords.csv`) are git-ignored.
+All notebooks automatically resolve `data/` relative to the repository root, regardless of whether Jupyter is started from the repo root or `notebooks/`.
 
 ## Running Tests
 
@@ -163,7 +157,7 @@ python -m unittest discover -s tests -v
 
 ## AI Usage
 
-Generative AI coding assistants were used selectively during development for UI prototyping, code refactoring and comments, repository setup, documentation, and smoke tests. See [AI_USAGE.md](AI_USAGE.md) for a detailed breakdown (including the distinction between development tools and offline ML/LLM models used in the notebooks).
+Generative AI coding assistants were used selectively during development for UI prototyping, code refactoring and comments, repository setup, documentation, and smoke tests. See [AI_USAGE.md](AI_USAGE.md) for a detailed breakdown (including the distinction between development tools and offline ML models used in the notebooks).
 
 ## License
 

@@ -27,11 +27,6 @@ pipeline = [
     "jupyter>=1.0",
     "ipykernel>=6.29",
 ]
-experimental = [
-    "transformers>=4.40",
-    "torch>=2.2",
-    "accelerate>=0.30",
-]
 
 [project.scripts]
 course-recommender-ui = "src.course_recommendation_ui:main"
