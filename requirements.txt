@@ -1,0 +1,6 @@
+# Core runtime dependencies for the recommender engine and local web UI
+numpy>=2.0
+pandas>=2.0
+
+# For reproducing the scraping, embedding, and topic modelling notebooks, see:
+#   pip install -r requirements-pipeline.txt

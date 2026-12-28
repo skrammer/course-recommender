@@ -1,0 +1,23 @@
+# Includes core runtime dependencies plus packages for the data/ML notebooks
+-r requirements.txt
+
+# Scraping
+requests>=2.31
+beautifulsoup4>=4.12
+
+# Embeddings & topic modelling
+sentence-transformers>=3.0
+bertopic>=0.16
+nltk>=3.8
+scikit-learn>=1.4
+hdbscan>=0.8.33
+umap-learn>=0.5.5
+
+# Local LLM keyword extraction (experimental notebook)
+transformers>=4.40
+torch>=2.2
+accelerate>=0.30
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29

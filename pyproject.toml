@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "course-recommender"
+version = "0.1.0"
+description = "Embedding-based course recommendation engine and local web UI for the Mannheim Master in Management (MMM) module catalogue."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+pipeline = [
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "sentence-transformers>=3.0",
+    "bertopic>=0.16",
+    "nltk>=3.8",
+    "scikit-learn>=1.4",
+    "hdbscan>=0.8.33",
+    "umap-learn>=0.5.5",
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+]
+experimental = [
+    "transformers>=4.40",
+    "torch>=2.2",
+    "accelerate>=0.30",
+]
+
+[project.scripts]
+course-recommender-ui = "src.course_recommendation_ui:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Treat NumPy archives as binary so Git never alters line endings
+*.npz binary

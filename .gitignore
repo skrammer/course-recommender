@@ -179,3 +179,21 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Experimental notebook caches & generated outputs
+data/cache.json
+data/cache_fixed.json
+data/MMM_Modulcatalogue_keywords.csv
+
+# Local model caches
+.huggingface/
+models/
